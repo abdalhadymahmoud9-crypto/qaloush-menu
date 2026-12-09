@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>مصطفى قالوش الكبابجي · منيو المحلة الكبرى</title>
+<meta name="description" content="منيو مصطفى قالوش الكبابجي في المحلة الكبرى بالأسعار، وطلب مباشر على واتساب.">
+<meta property="og:title" content="مصطفى قالوش الكبابجي · منيو المحلة الكبرى">
+<meta property="og:description" content="كباب وكفتة وريش ضاني من منيو قالوش.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#f6f1e7;--ink:#2a2320;--muted:#8a7d72;--green:#14523f;--green2:#1f6b52;}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--ink);font-family:'Tajawal',system-ui,sans-serif;
+  -webkit-font-smoothing:antialiased;padding-bottom:96px}
+img{display:block;max-width:100%}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px}
+/* top bar */
+.top{position:sticky;top:0;z-index:30;background:rgba(246,241,231,.92);backdrop-filter:blur(8px);
+  border-bottom:1px solid #e7dfd2}
+.top .wrap{display:flex;align-items:center;gap:10px;height:60px}
+.pills{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;flex:1}
+.pills::-webkit-scrollbar{display:none}
+.pill{white-space:nowrap;border:0;background:#efe7d9;color:#5d5147;font-family:inherit;font-size:14px;
+  padding:9px 16px;border-radius:999px;cursor:pointer;text-decoration:none;font-weight:500}
+.pill:hover{background:#e6dccb}
+.pill.on{background:#3b2d26;color:#fff}
+.dotbtn{width:40px;height:40px;border-radius:50%;background:#fff;border:1px solid #e2d8c8;
+  display:grid;place-items:center;font-size:20px;color:#5d5147;text-decoration:none;flex:0 0 auto}
+/* hero */
+.hero{display:grid;grid-template-columns:.95fr 1.05fr;gap:18px;margin:22px 0 26px}
+.hero .shot{order:2}
+.hero .card{order:1}
+.hero .shot{border-radius:26px;overflow:hidden;min-height:340px;background:#e9e1d3}
+.hero .shot img{width:100%;height:100%;object-fit:cover}
+.hero .shot.nophoto{background:linear-gradient(140deg,#14523f 0%,#2f4a3c 55%,#3a2d26 100%);
+  display:grid;place-items:center}
+.hero .shot.nophoto .hs{font-size:clamp(34px,6vw,64px);font-weight:800;color:#f7f3ea;opacity:.92;
+  letter-spacing:-1px}
+.card{background:var(--green);color:#f7f3ea;border-radius:26px;padding:30px 26px 26px;position:relative;
+  display:flex;flex-direction:column;align-items:center;text-align:center;justify-content:center;gap:12px}
+.logo{width:64px;height:64px;border-radius:50%;background:#f7f3ea;display:grid;place-items:center;
+  overflow:hidden;color:var(--green);font-weight:800;font-size:18px}
+.logo img{width:100%;height:100%;object-fit:contain;padding:8px}
+.script{font-family:Georgia,serif;font-style:italic;letter-spacing:.28em;font-size:13px;opacity:.75;
+  text-transform:lowercase}
+.card h1{font-size:clamp(30px,4.4vw,44px);line-height:1.15;font-weight:800;letter-spacing:-.5px}
+.card .tag{font-size:15px;line-height:1.75;opacity:.9;max-width:34ch}
+.hours{border:1px solid rgba(247,243,234,.45);border-radius:999px;padding:7px 16px;font-size:13px;opacity:.95}
+.cta{display:inline-flex;align-items:center;gap:8px;background:#f7f3ea;color:var(--green);
+  font-weight:700;font-size:16px;padding:13px 26px;border-radius:14px;text-decoration:none;margin-top:2px}
+/* blocks */
+.block{border-radius:26px;padding:26px 22px 24px;margin:0 0 20px}
+.bhead{margin-bottom:18px}
+.kicker{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:700;letter-spacing:.02em}
+.kicker .num{font-weight:800}
+.bhead h2{font-size:clamp(26px,3.6vw,36px);font-weight:800;line-height:1.15;margin:6px 0 4px;letter-spacing:-.4px}
+.bhead .sub{font-size:14px;opacity:.72;line-height:1.6}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:16px}
+.dish .ph{position:relative;border-radius:18px;overflow:hidden;aspect-ratio:1/1;background:#ddd3c4}
+.dish .ph img{width:100%;height:100%;object-fit:cover}
+.badge{position:absolute;inset-inline-start:10px;bottom:10px;background:#fff;color:#2a2320;font-weight:700;
+  font-size:13px;padding:5px 12px;border-radius:999px;box-shadow:0 2px 8px rgba(0,0,0,.12)}
+.flag{position:absolute;inset-inline-end:10px;top:10px;background:#2f2723;color:#f7f3ea;font-size:11px;
+  font-weight:700;padding:4px 10px;border-radius:999px}
+.dish h3{font-size:16px;font-weight:700;margin:10px 0 2px}
+.dish p{font-size:12.5px;line-height:1.55;opacity:.68}
+.rows{list-style:none;margin-top:16px}
+.row{display:flex;align-items:baseline;gap:8px;padding:11px 0;border-bottom:1px dashed rgba(0,0,0,.13)}
+.row:last-child{border-bottom:0}
+.row .rn{font-weight:700;font-size:15.5px;white-space:nowrap}
+.row .dots{flex:1;border-bottom:1.5px dotted currentColor;opacity:.3;transform:translateY(-4px)}
+.row .rp{font-weight:700;font-size:15px;white-space:nowrap}
+.row .rd{display:block;font-weight:400;font-size:12px;opacity:.62;margin-top:2px;white-space:normal}
+/* tones */
+.t-dark{background:#3a2d26;color:#f6efe6}
+.t-dark .kicker,.t-dark .badge{color:#3a2d26}
+.t-dark .kicker{color:#d9a85f}
+.t-mint{background:#e6f1ec}
+.t-mint .kicker{color:#1f6b52}
+.t-sand{background:#f7ead1}
+.t-sand .kicker{color:#a8641f}
+.t-lilac{background:#eee7f4}
+.t-lilac .kicker{color:#7b4a8f}
+.t-rose{background:#fbe9e4}
+.t-rose .kicker{color:#b4553a}
+.t-stone{background:#ece7df}
+.t-stone .kicker{color:#6b5a45}
+/* order bar */
+.orderbar{position:fixed;inset-inline:0;bottom:0;z-index:40;padding:10px 14px calc(10px + env(safe-area-inset-bottom));
+  background:rgba(246,241,231,.96);border-top:1px solid #e7dfd2;display:none}
+.orderbar a{display:flex;align-items:center;justify-content:center;gap:10px;background:var(--green2);color:#fff;
+  text-decoration:none;font-weight:700;font-size:16px;padding:15px;border-radius:16px}
+footer{text-align:center;color:var(--muted);font-size:12.5px;line-height:1.9;padding:8px 0 26px}
+footer a{color:inherit}
+@media(max-width:760px){
+  .hero{grid-template-columns:1fr;gap:0;margin:14px 0 18px}
+  .hero .shot{min-height:190px;border-radius:26px 26px 0 0}
+  .card{border-radius:0 0 26px 26px;margin-top:-34px;padding:26px 20px 24px;position:relative;z-index:2}
+  .block{padding:22px 16px 18px;border-radius:22px}
+  .cards{grid-template-columns:1fr 1fr;gap:12px}
+  .dish h3{font-size:14.5px}
+  .orderbar{display:block}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><nav class="pills"><a class="pill" href="#s1">مشاوي</a><a class="pill" href="#s2">ساندويتشات</a><a class="pill" href="#s3">صواني</a></nav>
+<a class="dotbtn" href="https://wa.me/201229597771" aria-label="اطلب على واتساب">✆</a></div></header>
+<div class="wrap">
+<section class="hero">
+  <div class="shot"><img src="images/i001.jpg" alt="مصطفى قالوش الكبابجي"></div>
+  <div class="card">
+    <div class="logo"><span>قالوش</span></div>
+    <div class="script">menu</div>
+    <h1>مصطفى قالوش الكبابجي</h1>
+    <p class="tag">كباب وكفتة وريش ضاني من منيو قالوش.</p>
+    <div class="hours">يوميًا</div>
+    <a class="cta" href="https://wa.me/201229597771">اطلب على واتساب</a>
+  </div>
+</section>
+<section class="block t-dark" id="s1"><div class="bhead"><div class="kicker"><span class="num">٠١</span><span>·</span><span>مشاوي</span></div><h2>مشاوي ضاني</h2><p class="sub">كباب وكفتة وريش من منيو قالوش</p></div><div class="cards"><article class="dish"><div class="ph"><img src="images/i001.jpg" alt="كفتة ضاني" loading="lazy"><span class="badge">٢٧٠ ج</span></div><h3>كفتة ضاني</h3><p>كفتة ضاني صافي</p></article><article class="dish"><div class="ph"><img src="images/i002.jpg" alt="كباب سادة" loading="lazy"><span class="badge">٢٩٠ ج</span></div><h3>كباب سادة</h3><p>كباب سادة ضاني</p></article><article class="dish"><div class="ph"><img src="images/i003.jpg" alt="ريش ضاني سادة" loading="lazy"><span class="badge">٣٠٠ ج</span></div><h3>ريش ضاني سادة</h3><p>ريش سادة ضاني</p></article><article class="dish"><div class="ph"><img src="images/i004.jpg" alt="طرب ضاني" loading="lazy"><span class="badge">٢٩٠ ج</span></div><h3>طرب ضاني</h3><p>طرب ضاني</p></article><article class="dish"><div class="ph"><img src="images/i005.jpg" alt="كبدة وكلاوي ضاني" loading="lazy"><span class="badge">٣٠٠ ج</span></div><h3>كبدة وكلاوي ضاني</h3><p>كبدة وكلاوي ضاني</p></article><article class="dish"><div class="ph"><img src="images/i006.jpg" alt="نيفا ضاني" loading="lazy"><span class="badge">٢٩٠ ج</span></div><h3>نيفا ضاني</h3><p>نيفا ضاني</p></article><article class="dish"><div class="ph"><img src="images/i007.jpg" alt="مشكل لحمة وكفتة" loading="lazy"><span class="badge">٢٧٥ ج</span></div><h3>مشكل لحمة وكفتة</h3><p>مشكل كباب وكفتة ضاني</p></article><article class="dish"><div class="ph"><img src="images/i008.jpg" alt="وجبة كومبو تركي" loading="lazy"><span class="badge">٤٩٠ ج</span></div><h3>وجبة كومبو تركي</h3><p>فرخه تركي أرز بطاطس</p></article></div></section><section class="block t-sand" id="s2"><div class="bhead"><div class="kicker"><span class="num">٠٢</span><span>·</span><span>ساندويتشات</span></div><h2>ساندويتشات</h2><p class="sub">ساندويتشات ضاني</p></div><div class="cards"><article class="dish"><div class="ph"><img src="images/i009.jpg" alt="سندوتش كفتة فراخ" loading="lazy"><span class="badge">٧٠ ج</span></div><h3>سندوتش كفتة فراخ</h3><p>سندوتش كفتة فراخ</p></article><article class="dish"><div class="ph"><img src="images/i010.jpg" alt="سندوتش كفتة ضاني" loading="lazy"><span class="badge">١٣٥ ج</span></div><h3>سندوتش كفتة ضاني</h3><p>سندوتش كفتة ضاني</p></article><article class="dish"><div class="ph"><img src="images/i011.jpg" alt="سندوتش لحمة ضاني" loading="lazy"><span class="badge">١٤٥ ج</span></div><h3>سندوتش لحمة ضاني</h3><p>سندوتش لحمة ضاني</p></article><article class="dish"><div class="ph"><img src="images/i012.jpg" alt="سندوتش سجق ضاني" loading="lazy"><span class="badge">١٤٥ ج</span></div><h3>سندوتش سجق ضاني</h3><p>سندوتش سجق ضاني</p></article><article class="dish"><div class="ph"><img src="images/i013.jpg" alt="سندوتش شرايح فراخ" loading="lazy"><span class="badge">٨٠ ج</span></div><h3>سندوتش شرايح فراخ</h3><p>سندوتش شرايح فراخ</p></article><article class="dish"><div class="ph"><img src="images/i014.jpg" alt="سندوتش كبدة إسكندراني ضاني" loading="lazy"><span class="badge">١٦٠ ج</span></div><h3>سندوتش كبدة إسكندراني ضاني</h3><p>سندوتش كبدة إسكندراني</p></article></div></section><section class="block t-stone" id="s3"><div class="bhead"><div class="kicker"><span class="num">٠٣</span><span>·</span><span>صواني</span></div><h2>صواني العزائم</h2><p class="sub">صواني عائلية</p></div><div class="cards"><article class="dish"><div class="ph"><img src="images/i015.jpg" alt="صينية العيلة" loading="lazy"><span class="badge">١٬٤٠٥ ج</span></div><h3>صينية العيلة</h3><p>فرخة ربع كفتة ضاني</p></article><article class="dish"><div class="ph"><img src="images/i016.jpg" alt="صينية الصحاب" loading="lazy"><span class="badge">١٬٤٠٥ ج</span></div><h3>صينية الصحاب</h3><p>فرخة ربع كفتة قراخ 2</p></article><article class="dish"><div class="ph"><img src="images/i017.jpg" alt="صينية الملوك" loading="lazy"><span class="badge">١٬٤٥٥ ج</span></div><h3>صينية الملوك</h3><p>جوز حمام ربع كفتة</p></article><article class="dish"><div class="ph"><img src="images/i018.jpg" alt="صينية الوحوش" loading="lazy"><span class="badge">١٬٦٧٠ ج</span></div><h3>صينية الوحوش</h3><p>فرخة ربع كفتة فراخ</p></article></div></section>
+<footer>مصطفى قالوش الكبابجي · المشحمة، شارع سعد محمد سعد، المحلة الكبرى<br>
+الأسعار كما وردت في منيو المطعم المعلن. للطلب والاستفسار: <a href="https://wa.me/201229597771">01229597771</a></footer>
+</div>
+<div class="orderbar"><a href="https://wa.me/201229597771">اطلب على واتساب · 01229597771</a></div>
+</body></html>
